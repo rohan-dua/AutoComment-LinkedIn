@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Comment Generator</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>AI Comment Generator</h1>
+      <p id="status">Open LinkedIn feed, then generate drafts.</p>
+      <pre id="debugLog" class="debug-log" aria-live="polite"></pre>
+
+      <div class="row">
+        <label class="field compact">
+          <span>Tone</span>
+          <select id="tone">
+            <option value="professional">Professional</option>
+            <option value="friendly">Friendly</option>
+            <option value="analytical">Analytical</option>
+          </select>
+        </label>
+
+        <label class="field compact">
+          <span>Posts</span>
+          <input id="maxPosts" type="number" min="1" max="8" value="3" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="saveBtn" type="button">Save Settings</button>
+        <button id="scanBtn" type="button">Scan + Generate</button>
+      </div>
+
+      <section>
+        <h2>Drafts</h2>
+        <div id="results" class="results"></div>
+      </section>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
